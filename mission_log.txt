@@ -1,0 +1,117 @@
+[L1 00:00] ===== NEW MISSION: AWAIS =====
+[L1 00:00] LEVEL 1 START
+[L1 00:21] SPOTTED by guard 2
+[L1 00:23] CAUGHT by guard 2
+[L1 00:31] SPOTTED by guard 2
+[L1 00:31] CAUGHT by guard 2
+[L1 00:38] SPOTTED by guard 3
+[L1 00:38] CAUGHT by guard 3
+[L1 00:38] GAME OVER score=0
+[L1 00:00] ===== NEW MISSION: MUHAMMADAWAIS =====
+[L1 00:00] LEVEL 1 START
+[L1 00:32] SPOTTED by guard 3
+[L1 00:34] CAUGHT by guard 3
+[L1 00:39] SPOTTED by guard 2
+[L1 00:40] CAUGHT by guard 2
+[L1 00:46] SPOTTED by guard 2
+[L1 00:46] SPOTTED by guard 3
+[L1 00:47] CAUGHT by guard 3
+[L1 00:47] GAME OVER score=0
+[L1 00:00] ===== NEW MISSION: FARAZ =====
+[L1 00:00] LEVEL 1 START
+[L1 00:16] SPOTTED by guard 3
+[L1 00:16] CAUGHT by guard 3
+[L1 00:46] SPOTTED by guard 1
+[L1 00:47] CAUGHT by guard 1
+[L1 01:00] SPOTTED by guard 2
+[L1 01:01] CAUGHT by guard 2
+[L1 01:01] GAME OVER score=0
+[L1 00:00] ===== NEW MISSION: FARAZ =====
+[L1 00:00] LEVEL 1 START
+[L1 00:48] SPOTTED by guard 1
+[L1 00:50] CAUGHT by guard 1
+[L1 00:00] ===== NEW MISSION: FARAZ =====
+[L1 00:00] LEVEL 1 START
+[L1 00:08] TERMINAL a SOLVED (Hex Decode)
+[L1 00:19] SPOTTED by guard 2
+[L1 00:19] CAUGHT by guard 2
+[L1 00:31] WRONG ANSWER at terminal b
+[L1 00:31] WRONG ANSWER at terminal b
+[L1 00:31] TERMINAL b SOLVED (Caesar Cipher)
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] WRONG ANSWER at terminal c
+[L1 00:54] TERMINAL c SOLVED (PIN Hash Crack)
+[L1 01:01] LEVEL 1 COMPLETE score=1089
+[L1 00:00] ===== NEW MISSION: HHHH =====
+[L1 00:00] LEVEL 1 START
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] WRONG ANSWER at terminal a
+[L1 00:12] GAME OVER score=50
+[L1 00:00] ===== NEW MISSION: HHHHH =====
+[L1 00:00] LEVEL 1 START
+[L1 00:00] ===== NEW MISSION: FARAZ =====
+[L1 00:00] LEVEL 1 START
+[L1 00:08] WRONG ANSWER at terminal a
+[L1 00:00] ===== NEW MISSION: GGGG =====
+[L1 00:00] LEVEL 1 START
+[L1 00:18] WRONG ANSWER at terminal a
+[L1 00:54] SPOTTED by guard 3
+[L1 01:05] SPOTTED by guard 3
+[L1 01:06] CAUGHT by guard 3
+[L1 00:00] ===== NEW MISSION: TALAL =====
+[L1 00:00] LEVEL 1 START
+[L1 00:14] SPOTTED by guard 3
+[L1 00:14] CAUGHT by guard 3
+[L1 00:24] SPOTTED by guard 2
+[L1 00:24] SPOTTED by guard 3
+[L1 00:24] CAUGHT by guard 2
+[L1 02:06] SPOTTED by guard 2
+[L1 02:06] SPOTTED by guard 3
+[L1 02:06] CAUGHT by guard 3
+[L1 02:06] GAME OVER score=0
+[L1 00:00] ===== NEW MISSION: TALAL =====
+[L1 00:00] LEVEL 1 START
+[L1 00:11] SPOTTED by guard 3
+[L1 00:11] CAUGHT by guard 3
+[L1 00:22] SPOTTED by guard 3
+[L1 00:26] CAUGHT by guard 3
+[L1 00:36] SPOTTED by guard 3
+[L1 00:36] CAUGHT by guard 3
+[L1 00:36] GAME OVER score=0
+[L1 00:00] ===== NEW MISSION: TALAL =====
+[L1 00:00] LEVEL 1 START
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] WRONG ANSWER at terminal a
+[L1 00:22] GAME OVER score=50
